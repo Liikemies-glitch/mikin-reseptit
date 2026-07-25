@@ -72,20 +72,22 @@ function imageSrc(src) {
   return escapeHtml(encodeURI(src));
 }
 
-function renderTitleCell(row) {
-  const thumb = row.image
-    ? `<img
+function renderThumb(src) {
+  if (!src) {
+    return `
+    <div class="cell cell--thumb">
+      <span class="thumb thumb--pending" aria-hidden="true">Kuva<br />tulossa</span>
+    </div>`;
+  }
+  return `
+    <div class="cell cell--thumb">
+      <img
         class="thumb"
-        src="${imageSrc(row.image)}"
+        src="${imageSrc(src)}"
         alt=""
         loading="lazy"
         decoding="async"
-      />`
-    : `<span class="thumb thumb--pending" aria-hidden="true">Kuva<br />tulossa</span>`;
-  return `
-    <div class="cell cell__title">
-      ${thumb}
-      <span class="cell__title-text">${escapeHtml(row.title)}</span>
+      />
     </div>`;
 }
 
@@ -134,8 +136,9 @@ function renderRecipeRow(row) {
         data-id="${escapeHtml(row.id)}"
         aria-label="${escapeHtml(row.title)}"
       >
+        ${renderThumb(row.image)}
         <div class="cell cell--rating">${rating}</div>
-        ${renderTitleCell(row)}
+        <div class="cell cell__title">${escapeHtml(row.title)}</div>
         <div class="cell">${escapeHtml(row.meta || "—")}</div>
         <div class="cell">${escapeHtml(row.macros || "—")}</div>
         <div class="cell"><span class="dot" aria-hidden="true"></span></div>
