@@ -72,24 +72,20 @@ function imageSrc(src) {
   return escapeHtml(encodeURI(src));
 }
 
-function datasetHasImages() {
-  return (state.data?.index || []).some((row) => row.image);
-}
-
-function renderThumb(src, showColumn) {
-  if (!showColumn) return "";
-  if (!src) {
-    return `<div class="cell cell--thumb" aria-hidden="true"></div>`;
-  }
-  return `
-    <div class="cell cell--thumb">
-      <img
+function renderTitleCell(row) {
+  const thumb = row.image
+    ? `<img
         class="thumb"
-        src="${imageSrc(src)}"
+        src="${imageSrc(row.image)}"
         alt=""
         loading="lazy"
         decoding="async"
-      />
+      />`
+    : "";
+  return `
+    <div class="cell cell__title">
+      ${thumb}
+      <span class="cell__title-text">${escapeHtml(row.title)}</span>
     </div>`;
 }
 
@@ -128,7 +124,7 @@ function renderGallery(images, title) {
     </figure>`;
 }
 
-function renderRecipeRow(row, showThumbs) {
+function renderRecipeRow(row) {
   const rating =
     typeof row.rating === "number" ? String(row.rating) : "—";
   return `
@@ -138,9 +134,8 @@ function renderRecipeRow(row, showThumbs) {
         data-id="${escapeHtml(row.id)}"
         aria-label="${escapeHtml(row.title)}"
       >
-        ${renderThumb(row.image, showThumbs)}
         <div class="cell cell--rating">${rating}</div>
-        <div class="cell cell__title">${escapeHtml(row.title)}</div>
+        ${renderTitleCell(row)}
         <div class="cell">${escapeHtml(row.meta || "—")}</div>
         <div class="cell">${escapeHtml(row.macros || "—")}</div>
         <div class="cell"><span class="dot" aria-hidden="true"></span></div>
@@ -150,11 +145,7 @@ function renderRecipeRow(row, showThumbs) {
 function renderIndexList() {
   const query = state.query.trim().toLocaleLowerCase("fi");
   const rows = sortedIndexRows(query);
-  const showThumbs = datasetHasImages();
 
-  els.indexView.classList.toggle("index--has-images", showThumbs);
-  const thumbHeader = els.indexView.querySelector(".index__header .cell--thumb");
-  if (thumbHeader) thumbHeader.hidden = !showThumbs;
   els.count.textContent = `${rows.length} / ${state.data.index.length}`;
   els.emptyState.hidden = rows.length > 0;
 
@@ -178,7 +169,7 @@ function renderIndexList() {
       <div class="index__section" role="presentation">
         <h2 class="index__section-title">${escapeHtml(group.section)}</h2>
       </div>`;
-      return heading + group.rows.map((row) => renderRecipeRow(row, showThumbs)).join("");
+      return heading + group.rows.map((row) => renderRecipeRow(row)).join("");
     })
     .join("");
 }
