@@ -81,7 +81,7 @@ function renderTitleCell(row) {
         loading="lazy"
         decoding="async"
       />`
-    : "";
+    : `<span class="thumb thumb--pending" aria-hidden="true">Kuva<br />tulossa</span>`;
   return `
     <div class="cell cell__title">
       ${thumb}
