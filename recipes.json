@@ -96,11 +96,11 @@
           "rating": 8,
           "id": "paaruuat-1",
           "images": [
-            "images/Moussaka.jpeg",
             "images/Moussaka whole meal.jpeg",
+            "images/Moussaka.jpeg",
             "images/Moussaka ladonta.jpeg"
           ],
-          "image": "images/Moussaka.jpeg"
+          "image": "images/Moussaka whole meal.jpeg"
         },
         {
           "title": "Intialainen jauhelihakeema",
@@ -141,11 +141,11 @@
           "rating": 9,
           "id": "paaruuat-2",
           "images": [
+            "images/Intialainen keema koko ateria.jpeg",
             "images/Intialainen keema 2.jpeg",
-            "images/Intialainen keema.jpeg",
-            "images/Intialainen keema koko ateria.jpeg"
+            "images/Intialainen keema.jpeg"
           ],
-          "image": "images/Intialainen keema 2.jpeg"
+          "image": "images/Intialainen keema koko ateria.jpeg"
         },
         {
           "title": "Appelsiinikana",
@@ -798,12 +798,12 @@
           "rating": 7,
           "id": "paaruuat-15",
           "images": [
+            "images/kalapasta ready meal.jpeg",
             "images/kalapasta 2.jpeg",
             "images/kalapasta 3.jpeg",
-            "images/kalapasta ready meal.jpeg",
             "images/kalapasta.jpeg"
           ],
-          "image": "images/kalapasta 2.jpeg"
+          "image": "images/kalapasta ready meal.jpeg"
         }
       ],
       "table": null,
@@ -1442,10 +1442,10 @@
       "meta": "~6 annosta",
       "macros": "~370 kcal / ~28 g prot per annos. Maku 5/5.",
       "rating": 8,
-      "image": "images/Moussaka.jpeg",
+      "image": "images/Moussaka whole meal.jpeg",
       "images": [
-        "images/Moussaka.jpeg",
         "images/Moussaka whole meal.jpeg",
+        "images/Moussaka.jpeg",
         "images/Moussaka ladonta.jpeg"
       ]
     },
@@ -1458,11 +1458,11 @@
       "meta": "~4–5 annosta",
       "macros": "~420 kcal / ~42 g prot per annos.",
       "rating": 9,
-      "image": "images/Intialainen keema 2.jpeg",
+      "image": "images/Intialainen keema koko ateria.jpeg",
       "images": [
+        "images/Intialainen keema koko ateria.jpeg",
         "images/Intialainen keema 2.jpeg",
-        "images/Intialainen keema.jpeg",
-        "images/Intialainen keema koko ateria.jpeg"
+        "images/Intialainen keema.jpeg"
       ]
     },
     {
@@ -1629,11 +1629,11 @@
       "meta": "2 annosta",
       "macros": "koko resepti ~1331 kcal / ~97 g prot · 2 ann: ~666 kcal…",
       "rating": 7,
-      "image": "images/kalapasta 2.jpeg",
+      "image": "images/kalapasta ready meal.jpeg",
       "images": [
+        "images/kalapasta ready meal.jpeg",
         "images/kalapasta 2.jpeg",
         "images/kalapasta 3.jpeg",
-        "images/kalapasta ready meal.jpeg",
         "images/kalapasta.jpeg"
       ]
     },
