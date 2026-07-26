@@ -956,21 +956,24 @@
           "image": "images/brownie.jpeg"
         },
         {
-          "title": "Proteiinibrownie",
-          "meta": "jauhoton, proteiinipohjainen · 2–6 annosta",
+          "title": "Proteiini-brownie",
+          "meta": "jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie",
           "blocks": [
             {
               "type": "section",
               "label": "Ainekset",
               "content": "",
               "items": [
-                "2 banaania (soseutettuna)",
-                "1 kananmuna",
-                "1 skuuppi (30 g) suklaanmakuista proteiinijauhetta",
-                "100 g maapähkinävoita",
-                "~1,2 tl ruokasoodaa",
-                "Suklaahiput ~20 g *(valinnainen — pensasmustikat toimivat myös, mutta valuvat mössöksi pohjalle: suklaahiput parempi jos rakenne merkitsee)*",
-                "**Valinnainen:** loraus Sippa Choconut -makeutussiirappia (kalorittoman suklaa-hasselpähkinäsiirapin lisäys tuo täyteläisempää ja pähkinäisempää makua). Ei pakollinen — sekoitetaan taikinan nestemäisen osan (maidon) joukkoon."
+                "6 isoa munanvalkuaista (n. 200 g)",
+                "1 g sitruunamehua",
+                "25 g sokeroimatonta kaakaojauhetta",
+                "60 g suklaanmakuista proteiinijauhetta",
+                "25–30 g makeutusainetta (esim. stevia tai erytritoli)",
+                "2 g leivinjauhetta",
+                "15–30 g sokeroimatonta maitoa (mantelimaito tai rasvaton maito)",
+                "5 g vaniljauutetta",
+                "Ripaus suolaa",
+                "Halutessa sokerittomia suklaahippuja (ei laskettu makroihin)"
               ]
             },
             {
@@ -979,40 +982,31 @@
               "content": "",
               "items": [],
               "steps": [
-                "Soseuta banaanit, sekoita kaikki ainekset tasaiseksi (jos käytät Choconut-siirappia, sekoita se taikinan nestemäisen osan/maidon joukkoon ennen yhdistämistä).",
-                "Kaada vuokaan.",
-                "Uuni 190–200°C, **~35 min** — jauhoton taikina kiinteytyy hitaasti, 25 min ei riitä.",
-                "Anna jäähtyä ennen leikkuuta — koostumus kiinteytyy myös jäähtyessä."
+                "Lämmitä uuni 180°C ja vuoraa pieni neliönmuotoinen vuoka leivinpaperilla.",
+                "Vatkaa munanvalkuaiset kovaksi vaahdoksi ja lisää sitruunamehu.",
+                "Sekoita toisessa kulhossa kaakaojauhe, proteiinijauhe, makeutusaine ja leivinjauhe.",
+                "Lisää vaniljauute ja maito kuivien aineiden joukkoon ja sekoita paksuksi tahnaksi.",
+                "Käännä tahna varovasti munanvalkuaisvaahdon joukkoon, jotta massa pysyy ilmavana.",
+                "Kaada vuokaan ja paista 15–20 minuuttia.",
+                "Anna jäähtyä kunnolla ennen leikkaamista."
               ]
             },
             {
               "type": "section",
-              "label": "Säilyvyys",
-              "content": "paranee jääkaapissa — koostumus tiivistyy ja maku tasaantuu, ei mene huonommaksi.",
+              "label": "Vinkki",
+              "content": "Lämmitä pala mikrossa 10–15 sekuntia ja tarjoile rasvattoman vaniljajogurtin tai proteiinivanukkaan kanssa — lopputulos on kuin lämmin suklaakakku.",
               "items": []
             },
             {
               "type": "section",
               "label": "Makrot",
-              "content": "koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g prot\n\n*(Choconut-siirappi on kaloriton — lisäys ei muuta makroja merkittävästi, ~4 kcal/100 ml.)*",
-              "items": [
-                "1/2 = ~490 kcal / ~29 g prot",
-                "1/6 = ~163 kcal / ~9,7 g prot"
-              ]
+              "content": "koko erä (arvio) ~410 kcal / ~76 g prot — erittäin proteiinipitoinen ja vähärasvainen (rungossa munanvalkuainen, kaakao ja proteiinijauhe; ei rasvalähdettä kuten maapähkinävoita).",
+              "items": []
             },
             {
               "type": "section",
-              "label": "Kevennetyt variaatiot (maapähkinävoin osittainen korvaus, ei vaadi erikoistuotteita)",
-              "content": "",
-              "items": [
-                "**(A) Omenasose-versio:** 60 g maapähkinävoita + 40 g omenasosetta muiden ainesten pysyessä samana. Koko satsi ~764 kcal / ~52 g prot; 1/6 = ~127 kcal / ~8,7 g prot.",
-                "**(B) Banaani-versio:** 3 banaania (2 sijaan) + 60 g maapähkinävoita. Koko satsi ~836 kcal / ~53 g prot; 1/6 = ~139 kcal / ~8,8 g prot."
-              ]
-            },
-            {
-              "type": "section",
-              "label": "Lisävinkki",
-              "content": "Barebells-patukka (55 g, 217 kcal / 16 g prot) paloina sekaan toimii suklaahippujen tilalla, mutta sulaa uunissa eikä pysy ehjänä hippuna — tuo makutaskuja. Banaanimaku sopii pohjaan hyvin.",
+              "label": "Huom",
+              "content": "Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin.",
               "items": []
             }
           ],
@@ -1746,9 +1740,9 @@
       "id": "jalkiruoat-1",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
-      "title": "Proteiinibrownie",
-      "meta": "jauhoton, proteiinipohjainen · 2–6 annosta",
-      "macros": "koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g…",
+      "title": "Proteiini-brownie",
+      "meta": "jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie",
+      "macros": "koko erä (arvio) ~410 kcal / ~76 g prot — erittäin prot…",
       "rating": null,
       "image": "images/protsku brownie 2.jpeg",
       "images": [
