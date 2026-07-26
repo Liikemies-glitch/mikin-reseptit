@@ -889,7 +889,74 @@
       "name": "Jälkiruoat",
       "recipes": [
         {
-          "title": "Brownie",
+          "title": "Banaanibrownie",
+          "meta": "2–6 annosta",
+          "blocks": [
+            {
+              "type": "section",
+              "label": "Ainekset",
+              "content": "",
+              "items": [
+                "2 banaania (soseutettuna)",
+                "1 kananmuna",
+                "1 skuuppi (30 g) suklaaproteiinijauhetta",
+                "100 g maapähkinävoita",
+                "~1,2 tl ruokasoodaa",
+                "Suklaahiput ~20 g (valinnainen)"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valmistus",
+              "content": "Sekoita kaikki tasaiseksi, kaada vuokaan, uuni 190–200°C **~35 min** (jauhoton taikina kiinteytyy hitaasti — 25 min ei riitä). Anna jäähtyä ennen leikkuuta, koostumus kiinteytyy myös jäähtyessä.",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Säilyvyys",
+              "content": "paranee jääkaapissa — koostumus tiivistyy, maku tasaantuu.",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Mustikkaversio",
+              "content": "pensasmustikat toimivat suklaahippujen tilalla, mutta valuvat mössöksi pohjalle — suklaahiput parempi jos rakenne merkitsee.",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Makrot",
+              "content": "koko satsi ~979 kcal / ~58 g prot",
+              "items": [
+                "1/2 = ~490 kcal / ~29 g prot",
+                "1/6 = ~163 kcal / ~9,7 g prot"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Kevennetyt variaatiot",
+              "content": "",
+              "items": [
+                "**(A) Omenasose-versio:** 60 g maapähkinävoita + 40 g omenasosetta. Koko satsi ~764 kcal / ~52 g prot; 1/6 = ~127 kcal / ~8,7 g prot.",
+                "**(B) Banaani-versio:** 3 banaania (2 sijaan) + 60 g maapähkinävoita. Koko satsi ~836 kcal / ~53 g prot; 1/6 = ~139 kcal / ~8,8 g prot."
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Lisävinkki",
+              "content": "Barebells-patukka (55 g, 217 kcal / 16 g prot) paloina sekaan toimii suklaahippujen tilalla, mutta sulaa uunissa eikä pysy ehjänä — tuo makutaskuja. Banaanimaku sopii pohjaan hyvin.",
+              "items": []
+            }
+          ],
+          "rating": 9,
+          "id": "jalkiruoat-0",
+          "images": [
+            "images/brownie.jpeg"
+          ],
+          "image": "images/brownie.jpeg"
+        },
+        {
+          "title": "Proteiinibrownie",
           "meta": "jauhoton, proteiinipohjainen · 2–6 annosta",
           "blocks": [
             {
@@ -949,15 +1016,14 @@
               "items": []
             }
           ],
-          "rating": 9,
-          "id": "jalkiruoat-0",
+          "rating": null,
+          "id": "jalkiruoat-1",
           "images": [
-            "images/brownie.jpeg",
             "images/protsku brownie 2.jpeg",
             "images/protsku brownie 3.jpeg",
             "images/protsku brownie 4.jpeg"
           ],
-          "image": "images/brownie.jpeg"
+          "image": "images/protsku brownie 2.jpeg"
         },
         {
           "title": "Proteiini-porkkanakakku",
@@ -1030,7 +1096,7 @@
             }
           ],
           "rating": 9,
-          "id": "jalkiruoat-1",
+          "id": "jalkiruoat-2",
           "images": [
             "images/porkkanakakku ilman frostingia.jpeg"
           ],
@@ -1082,7 +1148,7 @@
             }
           ],
           "rating": 8,
-          "id": "jalkiruoat-2",
+          "id": "jalkiruoat-3",
           "images": [],
           "image": null
         },
@@ -1115,7 +1181,7 @@
             }
           ],
           "rating": 10,
-          "id": "jalkiruoat-3",
+          "id": "jalkiruoat-4",
           "images": [],
           "image": null
         },
@@ -1157,7 +1223,7 @@
             }
           ],
           "rating": 6,
-          "id": "jalkiruoat-4",
+          "id": "jalkiruoat-5",
           "images": [],
           "image": null
         }
@@ -1666,13 +1732,26 @@
       "id": "jalkiruoat-0",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
-      "title": "Brownie",
-      "meta": "jauhoton, proteiinipohjainen · 2–6 annosta",
-      "macros": "koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g…",
+      "title": "Banaanibrownie",
+      "meta": "2–6 annosta",
+      "macros": "koko satsi ~979 kcal / ~58 g prot · 1/2 = ~490 kcal / ~…",
       "rating": 9,
       "image": "images/brownie.jpeg",
       "images": [
-        "images/brownie.jpeg",
+        "images/brownie.jpeg"
+      ]
+    },
+    {
+      "kind": "recipe",
+      "id": "jalkiruoat-1",
+      "sectionId": "jalkiruoat",
+      "section": "Jälkiruoat",
+      "title": "Proteiinibrownie",
+      "meta": "jauhoton, proteiinipohjainen · 2–6 annosta",
+      "macros": "koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g…",
+      "rating": null,
+      "image": "images/protsku brownie 2.jpeg",
+      "images": [
         "images/protsku brownie 2.jpeg",
         "images/protsku brownie 3.jpeg",
         "images/protsku brownie 4.jpeg"
@@ -1680,7 +1759,7 @@
     },
     {
       "kind": "recipe",
-      "id": "jalkiruoat-1",
+      "id": "jalkiruoat-2",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Proteiini-porkkanakakku",
@@ -1694,7 +1773,7 @@
     },
     {
       "kind": "recipe",
-      "id": "jalkiruoat-2",
+      "id": "jalkiruoat-3",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Raejuusto-vadelmajäätelö",
@@ -1706,7 +1785,7 @@
     },
     {
       "kind": "recipe",
-      "id": "jalkiruoat-3",
+      "id": "jalkiruoat-4",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Vadelmapirtelö",
@@ -1718,7 +1797,7 @@
     },
     {
       "kind": "recipe",
-      "id": "jalkiruoat-4",
+      "id": "jalkiruoat-5",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Mikin rahkakakku",
