@@ -240,12 +240,23 @@ def image_rank(path: str) -> tuple[int, str]:
     """Prefer plated/finished shots before prep / component photos."""
     name = slugify(Path(path).stem)
     secondary = any(hint in name for hint in IMAGE_SECONDARY_HINTS)
-    plated = any(h in name for h in ("ateria", "whole-meal", "wholemeal", "lautanen"))
+    plated = any(
+        h in name
+        for h in (
+            "ateria",
+            "whole-meal",
+            "wholemeal",
+            "ready-meal",
+            "readymeal",
+            "lautanen",
+            "valmis",
+        )
+    )
     if secondary:
         return (2, path)
     if plated:
-        return (1, path)
-    return (0, path)
+        return (0, path)
+    return (1, path)
 
 
 def discover_images_by_slug(known_slugs: set[str] | None = None) -> dict[str, list[str]]:
