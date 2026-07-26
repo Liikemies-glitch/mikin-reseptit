@@ -323,7 +323,7 @@ function goBackToIndex() {
 }
 
 async function init() {
-  const res = await fetch("./recipes.json?v=75");
+  const res = await fetch("./recipes.json?v=76");
   state.data = await res.json();
 
   document.title = state.data.brand || state.data.title;

@@ -19,7 +19,8 @@ Tiedostonimi kertoo reseptin. Esimerkkejä:
 | `intialainen-jauhelihakeema.jpg` / `keema.jpg` | Intialainen jauhelihakeema |
 | `proteiini-porkkanakakku.jpg` | Proteiini-porkkanakakku |
 | `curry-lohipasta.jpg` / `lohipasta.jpg` | Curry-lohipasta |
-| `brownie-2.jpg` (prosessi) | Brownie — main-kuva erikseen myöhemmin |
+| `brownie.jpg` | Banaanibrownie |
+| `protsku brownie 2.jpg` | Proteiinibrownie (main-kuva myöhemmin) |
 
 Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 
