@@ -460,37 +460,35 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 
 ---
 
-### Proteiinibrownie
-*jauhoton, proteiinipohjainen · 2–6 annosta*
+### Proteiini-brownie
+*jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
 
 **Ainekset:**
-- 2 banaania (soseutettuna)
-- 1 kananmuna
-- 1 skuuppi (30 g) suklaanmakuista proteiinijauhetta
-- 100 g maapähkinävoita
-- ~1,2 tl ruokasoodaa
-- Suklaahiput ~20 g *(valinnainen — pensasmustikat toimivat myös, mutta valuvat mössöksi pohjalle: suklaahiput parempi jos rakenne merkitsee)*
-- **Valinnainen:** loraus Sippa Choconut -makeutussiirappia (kalorittoman suklaa-hasselpähkinäsiirapin lisäys tuo täyteläisempää ja pähkinäisempää makua). Ei pakollinen — sekoitetaan taikinan nestemäisen osan (maidon) joukkoon.
+- 6 isoa munanvalkuaista (n. 200 g)
+- 1 g sitruunamehua
+- 25 g sokeroimatonta kaakaojauhetta
+- 60 g suklaanmakuista proteiinijauhetta
+- 25–30 g makeutusainetta (esim. stevia tai erytritoli)
+- 2 g leivinjauhetta
+- 15–30 g sokeroimatonta maitoa (mantelimaito tai rasvaton maito)
+- 5 g vaniljauutetta
+- Ripaus suolaa
+- Halutessa sokerittomia suklaahippuja (ei laskettu makroihin)
 
 **Valmistus:**
-1. Soseuta banaanit, sekoita kaikki ainekset tasaiseksi (jos käytät Choconut-siirappia, sekoita se taikinan nestemäisen osan/maidon joukkoon ennen yhdistämistä).
-2. Kaada vuokaan.
-3. Uuni 190–200°C, **~35 min** — jauhoton taikina kiinteytyy hitaasti, 25 min ei riitä.
-4. Anna jäähtyä ennen leikkuuta — koostumus kiinteytyy myös jäähtyessä.
+1. Lämmitä uuni 180°C ja vuoraa pieni neliönmuotoinen vuoka leivinpaperilla.
+2. Vatkaa munanvalkuaiset kovaksi vaahdoksi ja lisää sitruunamehu.
+3. Sekoita toisessa kulhossa kaakaojauhe, proteiinijauhe, makeutusaine ja leivinjauhe.
+4. Lisää vaniljauute ja maito kuivien aineiden joukkoon ja sekoita paksuksi tahnaksi.
+5. Käännä tahna varovasti munanvalkuaisvaahdon joukkoon, jotta massa pysyy ilmavana.
+6. Kaada vuokaan ja paista 15–20 minuuttia.
+7. Anna jäähtyä kunnolla ennen leikkaamista.
 
-**Säilyvyys:** paranee jääkaapissa — koostumus tiivistyy ja maku tasaantuu, ei mene huonommaksi.
+**Vinkki:** Lämmitä pala mikrossa 10–15 sekuntia ja tarjoile rasvattoman vaniljajogurtin tai proteiinivanukkaan kanssa — lopputulos on kuin lämmin suklaakakku.
 
-**Makrot:** koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g prot
-- 1/2 = ~490 kcal / ~29 g prot
-- 1/6 = ~163 kcal / ~9,7 g prot
+**Makrot:** koko erä (arvio) ~410 kcal / ~76 g prot — erittäin proteiinipitoinen ja vähärasvainen (rungossa munanvalkuainen, kaakao ja proteiinijauhe; ei rasvalähdettä kuten maapähkinävoita).
 
-*(Choconut-siirappi on kaloriton — lisäys ei muuta makroja merkittävästi, ~4 kcal/100 ml.)*
-
-**Kevennetyt variaatiot (maapähkinävoin osittainen korvaus, ei vaadi erikoistuotteita):**
-- **(A) Omenasose-versio:** 60 g maapähkinävoita + 40 g omenasosetta muiden ainesten pysyessä samana. Koko satsi ~764 kcal / ~52 g prot; 1/6 = ~127 kcal / ~8,7 g prot.
-- **(B) Banaani-versio:** 3 banaania (2 sijaan) + 60 g maapähkinävoita. Koko satsi ~836 kcal / ~53 g prot; 1/6 = ~139 kcal / ~8,8 g prot.
-
-**Lisävinkki:** Barebells-patukka (55 g, 217 kcal / 16 g prot) paloina sekaan toimii suklaahippujen tilalla, mutta sulaa uunissa eikä pysy ehjänä hippuna — tuo makutaskuja. Banaanimaku sopii pohjaan hyvin.
+**Huom:** Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin.
 
 ---
 

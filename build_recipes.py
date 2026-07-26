@@ -57,9 +57,11 @@ FILENAME_ALIASES = {
     "banaanibrownie": "banaanibrownie",
     "mustikka": "banaanibrownie",
     "mustikkabrownie": "banaanibrownie",
-    "protsku-brownie": "proteiinibrownie",
-    "protsku": "proteiinibrownie",
-    "proteiinibrownie": "proteiinibrownie",
+    "protsku-brownie": "proteiini-brownie",
+    "protsku": "proteiini-brownie",
+    "proteiinibrownie": "proteiini-brownie",
+    "proteiini-brownie": "proteiini-brownie",
+    "munanvalkuais-suklaakakku": "proteiini-brownie",
 }
 
 # Filename hints that should sort after the main plated shot
