@@ -646,7 +646,7 @@ Proteiinitehokkain jälkiruoka varastossa: 8,4 kcal per proteiinigramma (vrt. br
 ---
 
 ### Pikainen tomaattikastike
-*Uunipizzan / pastan pohjaksi · ~200 g erä*
+*Uunipizzan / pastan pohjaksi · ~200 g erä · 9/10*
 
 **Soveltuu:** Curry-lohipastaan, rahkapohja-pizzaan ja muuhun pastaan — tiivis, ei tee vuoasta vetistä.
 
