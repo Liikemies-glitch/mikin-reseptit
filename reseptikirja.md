@@ -461,7 +461,7 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 ---
 
 ### Kengänpohjabrownie
-*1–3 annosta · 5/10 · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
+*1–3 annosta · 5/10*
 
 **Ainekset:**
 - 6 isoa munanvalkuaista (n. 200 g)
@@ -490,7 +490,7 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 
 **Makrot:** koko erä (arvio) ~410 kcal / ~76 g prot — erittäin proteiinipitoinen ja vähärasvainen (rungossa munanvalkuainen, kaakao ja proteiinijauhe; ei rasvalähdettä kuten maapähkinävoita).
 
-**Huom:** Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin. Paistoaika: 30 min 180°C oli liikaa.
+**Huom:** Jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie. Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin. Paistoaika: 30 min 180°C oli liikaa.
 
 ---
 

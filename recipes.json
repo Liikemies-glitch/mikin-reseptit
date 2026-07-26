@@ -957,7 +957,7 @@
         },
         {
           "title": "Kengänpohjabrownie",
-          "meta": "1–3 annosta · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie",
+          "meta": "1–3 annosta",
           "blocks": [
             {
               "type": "section",
@@ -1012,7 +1012,7 @@
             {
               "type": "section",
               "label": "Huom",
-              "content": "Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin. Paistoaika: 30 min 180°C oli liikaa.",
+              "content": "Jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie. Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin. Paistoaika: 30 min 180°C oli liikaa.",
               "items": []
             }
           ],
@@ -1749,7 +1749,7 @@
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Kengänpohjabrownie",
-      "meta": "1–3 annosta · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie",
+      "meta": "1–3 annosta",
       "macros": "koko erä (arvio) ~410 kcal / ~76 g prot — erittäin prot…",
       "rating": 5,
       "image": "images/main kuva kengänpohjabrownie.jpeg",
