@@ -2,25 +2,25 @@
 
 Proteiinipainotteinen reseptikirja verkossa.
 
-**Sivusto (ihmisille):** https://liikemies-glitch.github.io/mikin-reseptit/
+**Sivusto (ihmisille):** https://mikinreseptit.fi/
 
 ## Anna agentille tämä URL (ei etusivua)
 
 Etusivu on JavaScript-SPA — ChatGPT/Claude näkee siitä usein vain tyhjän kuoren. Anna agentille sen sijaan:
 
 ```text
-https://liikemies-glitch.github.io/mikin-reseptit/llms.txt
+https://mikinreseptit.fi/llms.txt
 ```
 
 tai suoraan koko kirja:
 
 ```text
-https://liikemies-glitch.github.io/mikin-reseptit/reseptikirja.md
+https://mikinreseptit.fi/reseptikirja.md
 ```
 
 ### Esimerkki Cursorille / ChatGPT:lle / Claudelle
 
-> Käytä lähteenä https://liikemies-glitch.github.io/mikin-reseptit/llms.txt  
+> Käytä lähteenä https://mikinreseptit.fi/llms.txt  
 > Hae sieltä linkatut `reseptikirja.md` tai `recipes.json` (älä scrapea etusivun HTML:ää).  
 > Suosittele proteiinipitoista illallista ja anna valmistusohjeet suomeksi.
 

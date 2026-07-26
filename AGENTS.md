@@ -6,11 +6,11 @@ Käytä tätä, kun käyttäjä pyytää reseptisuosituksia tai valmistusohjeita
 
 | Tiedosto | URL | Käyttö |
 |---|---|---|
-| Markdown | https://liikemies-glitch.github.io/mikin-reseptit/reseptikirja.md | täydet ohjeet |
-| JSON | https://liikemies-glitch.github.io/mikin-reseptit/recipes.json | suodatus / haku |
-| Indeksi | https://liikemies-glitch.github.io/mikin-reseptit/llms.txt | mitä lukea |
+| Markdown | https://mikinreseptit.fi/reseptikirja.md | täydet ohjeet |
+| JSON | https://mikinreseptit.fi/recipes.json | suodatus / haku |
+| Indeksi | https://mikinreseptit.fi/llms.txt | mitä lukea |
 
-**Älä scrapea** `https://liikemies-glitch.github.io/mikin-reseptit/` HTML-kuorta. Se on JS-SPA eikä sisällä reseptejä ennen kuin `recipes.json` on ladattu selaimessa. Staattiset `.md` / `.json` / `llms.txt` sisältävät kaiken.
+**Älä scrapea** `https://mikinreseptit.fi/` HTML-kuorta. Se on JS-SPA eikä sisällä reseptejä ennen kuin `recipes.json` on ladattu selaimessa. Staattiset `.md` / `.json` / `llms.txt` sisältävät kaiken.
 
 ## Säännöt
 
@@ -20,7 +20,7 @@ Käytä tätä, kun käyttäjä pyytää reseptisuosituksia tai valmistusohjeita
 4. **Valmistusohjeet** ota vain lähteen `Valmistus`-osiosta. Jos ohje puuttuu, sano se suoraan.
 5. **Makrot** ovat arvioita — kerro se lyhyesti.
 6. **Kieli:** vastaa käyttäjän kielellä (yleensä suomi).
-7. **Linkitä** tarvittaessa UI-reseptiin: `https://liikemies-glitch.github.io/mikin-reseptit/?r=<id>` (id löytyy JSONista, esim. `paaruuat-0`).
+7. **Linkitä** tarvittaessa UI-reseptiin: `https://mikinreseptit.fi/?r=<id>` (id löytyy JSONista, esim. `paaruuat-0`).
 
 ## Reseptien kirjoittaminen (`reseptikirja.md`)
 
@@ -42,5 +42,5 @@ Kuvat: droppaa tiedostot `images/`-kansioon (nimeä reseptin mukaan, ks. `images
 
 ## Esimerkkiprompti käyttäjälle
 
-> Käytä lähteenä https://liikemies-glitch.github.io/mikin-reseptit/llms.txt  
+> Käytä lähteenä https://mikinreseptit.fi/llms.txt  
 > Hae reseptikirja.md tai recipes.json. Suosittele illallista ~40 g proteiinilla ja anna valmistusohjeet.

@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Preferred entry for AI agents
-# https://liikemies-glitch.github.io/mikin-reseptit/llms.txt
+# https://mikinreseptit.fi/llms.txt
