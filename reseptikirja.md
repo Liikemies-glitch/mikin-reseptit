@@ -460,8 +460,8 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 
 ---
 
-### Proteiini-brownie
-*1–3 annosta · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
+### Kengänpohjabrownie
+*1–3 annosta · 5/10 · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
 
 **Ainekset:**
 - 6 isoa munanvalkuaista (n. 200 g)
@@ -481,14 +481,16 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 3. Sekoita toisessa kulhossa kaakaojauhe, proteiinijauhe, makeutusaine ja leivinjauhe.
 4. Lisää vaniljauute ja maito kuivien aineiden joukkoon ja sekoita paksuksi tahnaksi.
 5. Käännä tahna varovasti munanvalkuaisvaahdon joukkoon, jotta massa pysyy ilmavana.
-6. Kaada vuokaan ja paista 15–20 minuuttia.
+6. Kaada vuokaan ja paista **15–20 minuuttia** (älä venytä — 30 min / 180°C kuivattaa kengänpohjaksi).
 7. Anna jäähtyä kunnolla ennen leikkaamista.
 
-**Vinkki:** Lämmitä pala mikrossa 10–15 sekuntia ja tarjoile rasvattoman vaniljajogurtin tai proteiinivanukkaan kanssa — lopputulos on kuin lämmin suklaakakku.
+**Vinkki:** Syö nesteen kanssa — koko kakkua ei saa ulos ilman nestettä. Lämmitä pala mikrossa 10–15 sekuntia ja tarjoile rasvattoman vaniljajogurtin tai proteiinivanukkaan kanssa.
+
+**Tuunausidea:** Tähän voisi tuoda makua oikeilla marjoilla ja raikkaalla frostingilla päälle — sellaisenaan frosting/marjat eivät oikein toimi tämän kuivan rakenteen kanssa.
 
 **Makrot:** koko erä (arvio) ~410 kcal / ~76 g prot — erittäin proteiinipitoinen ja vähärasvainen (rungossa munanvalkuainen, kaakao ja proteiinijauhe; ei rasvalähdettä kuten maapähkinävoita).
 
-**Huom:** Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin.
+**Huom:** Makrot ovat arvio annettujen ainesosien perusteella — ei vielä vahvistettu tarkalla punnituksella tai jaolla paloihin. Paistoaika: 30 min 180°C oli liikaa.
 
 ---
 

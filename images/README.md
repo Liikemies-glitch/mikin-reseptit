@@ -20,7 +20,8 @@ Tiedostonimi kertoo reseptin. Esimerkkejä:
 | `proteiini-porkkanakakku.jpg` | Proteiini-porkkanakakku |
 | `curry-lohipasta.jpg` / `lohipasta.jpg` | Curry-lohipasta |
 | `brownie.jpg` | Banaanibrownie |
-| `protsku brownie 2.jpg` | Proteiini-brownie (main-kuva myöhemmin) |
+| `kenganpohjabrownie.jpg` (+ `-2`) | Kengänpohjabrownie |
+| `protsku brownie 2.jpg` | Kengänpohjabrownie (prosessi) |
 
 Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 
