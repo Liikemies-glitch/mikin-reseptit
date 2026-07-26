@@ -1019,11 +1019,13 @@
           "rating": 5,
           "id": "jalkiruoat-1",
           "images": [
+            "images/main kuva kengänpohjabrownie.jpeg",
+            "images/kengänpohjabrownie valmis.jpeg",
             "images/protsku brownie 2.jpeg",
             "images/protsku brownie 3.jpeg",
             "images/protsku brownie 4.jpeg"
           ],
-          "image": "images/protsku brownie 2.jpeg"
+          "image": "images/main kuva kengänpohjabrownie.jpeg"
         },
         {
           "title": "Proteiini-porkkanakakku",
@@ -1750,8 +1752,10 @@
       "meta": "1–3 annosta · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie",
       "macros": "koko erä (arvio) ~410 kcal / ~76 g prot — erittäin prot…",
       "rating": 5,
-      "image": "images/protsku brownie 2.jpeg",
+      "image": "images/main kuva kengänpohjabrownie.jpeg",
       "images": [
+        "images/main kuva kengänpohjabrownie.jpeg",
+        "images/kengänpohjabrownie valmis.jpeg",
         "images/protsku brownie 2.jpeg",
         "images/protsku brownie 3.jpeg",
         "images/protsku brownie 4.jpeg"

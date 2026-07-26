@@ -249,7 +249,9 @@ def resolve_stem_to_slug(stem: str, known_slugs: set[str]) -> str | None:
 def image_rank(path: str) -> tuple[int, str]:
     """Prefer plated/finished shots before prep / component photos."""
     name = slugify(Path(path).stem)
+    tokens = name.split("-")
     secondary = any(hint in name for hint in IMAGE_SECONDARY_HINTS)
+    main_shot = tokens[:1] == ["main"] or "main-kuva" in name
     plated = any(
         h in name
         for h in (
@@ -264,6 +266,8 @@ def image_rank(path: str) -> tuple[int, str]:
     )
     if secondary:
         return (2, path)
+    if main_shot:
+        return (-1, path)
     if plated:
         return (0, path)
     return (1, path)
