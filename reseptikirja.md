@@ -364,6 +364,38 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 
 ---
 
+### Curry-lohipasta
+*2 annosta · 7/10*
+
+**Ainekset:**
+- 3 purkkia (yhteensä 240 g valutettuna) lohta sitruunaöljyssä — *tai mieluiten tuoretta lohta*
+- 1 tomaatti, pilkottuna
+- 230 g kidneypapuja, valutettuna
+- 100 g pastaa (kuivapaino)
+- 50 g omatekoista tomaattikastiketta (ks. Pikainen tomaattikastike, tai valmis vastaava)
+- Curryjauhetta, juustokuminaa, mustapippuria
+
+**Curryjogurttisoosi:**
+- 150 g kreikkalaista jogurttia
+- 1 tl curryjauhetta
+- Ripaus juustokuminaa
+- 1–2 tl sitruunamehua
+- 1 tl tummaa ruokosokeria
+- Suola maun mukaan
+
+**Valmistus:**
+1. Valuta lohipurkit. Sekoita uunivuoassa lohi, pilkottu tomaatti, kidneypavut ja tomaattikastike. Mausta curryjauheella, juustokuminalla ja mustapippurilla. Ei lisäöljyä — kalapurkin sitruunaöljy riittää (tuoreella lohella lorauta hieman öljyä).
+2. Uuni 200°C, ~15–18 min (säilykelohi on jo esikypsää — tarkoitus on vain lämmittää ja saada maut kiinnittymään; liian pitkä aika kuivattaa kalan. Tuore lohi: kypsennä kunnes juuri kypsää).
+3. Keitä pasta samaan aikaan erikseen, valuta.
+4. Sekoita curryjogurttisoosin ainekset tasaiseksi.
+5. Kun vuoka tulee uunista, sekoita pasta joukkoon. Kaada curryjogurttisoosi päälle ja sekoita huolella läpi muhennokseksi.
+
+**Huom:** Kannattaa käyttää tuoretta lohta. Säilykelohi testattu — maku ei ihan sillä tasolla millä hyvässä lohessa kuuluisi olla.
+
+**Makrot:** koko resepti ~1331 kcal / ~97 g prot · 2 ann: ~666 kcal / ~49 g prot
+
+---
+
 ## Aamupalat
 
 ### Mikin köyhä aamusmoothie
@@ -400,31 +432,36 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 ## Jälkiruoat
 
 ### Brownie
-*2–6 annosta · 9/10*
+*jauhoton, proteiinipohjainen · 2–6 annosta · 9/10*
 
 **Ainekset:**
 - 2 banaania (soseutettuna)
 - 1 kananmuna
-- 1 skuuppi (30 g) suklaaproteiinijauhetta
+- 1 skuuppi (30 g) suklaanmakuista proteiinijauhetta
 - 100 g maapähkinävoita
 - ~1,2 tl ruokasoodaa
-- Suklaahiput ~20 g (valinnainen)
+- Suklaahiput ~20 g *(valinnainen — pensasmustikat toimivat myös, mutta valuvat mössöksi pohjalle: suklaahiput parempi jos rakenne merkitsee)*
+- **Valinnainen:** loraus Sippa Choconut -makeutussiirappia (kalorittoman suklaa-hasselpähkinäsiirapin lisäys tuo täyteläisempää ja pähkinäisempää makua). Ei pakollinen — sekoitetaan taikinan nestemäisen osan (maidon) joukkoon.
 
-**Valmistus:** Sekoita kaikki tasaiseksi, kaada vuokaan, uuni 190–200°C **~35 min** (jauhoton taikina kiinteytyy hitaasti — 25 min ei riitä). Anna jäähtyä ennen leikkuuta, koostumus kiinteytyy myös jäähtyessä.
+**Valmistus:**
+1. Soseuta banaanit, sekoita kaikki ainekset tasaiseksi (jos käytät Choconut-siirappia, sekoita se taikinan nestemäisen osan/maidon joukkoon ennen yhdistämistä).
+2. Kaada vuokaan.
+3. Uuni 190–200°C, **~35 min** — jauhoton taikina kiinteytyy hitaasti, 25 min ei riitä.
+4. Anna jäähtyä ennen leikkuuta — koostumus kiinteytyy myös jäähtyessä.
 
-**Säilyvyys:** paranee jääkaapissa — koostumus tiivistyy, maku tasaantuu.
+**Säilyvyys:** paranee jääkaapissa — koostumus tiivistyy ja maku tasaantuu, ei mene huonommaksi.
 
-**Mustikkaversio:** pensasmustikat toimivat suklaahippujen tilalla, mutta valuvat mössöksi pohjalle — suklaahiput parempi jos rakenne merkitsee.
-
-**Makrot:** koko satsi ~979 kcal / ~58 g prot
+**Makrot:** koko satsi (ilman Choconut-lisäystä) ~979 kcal / ~58 g prot
 - 1/2 = ~490 kcal / ~29 g prot
 - 1/6 = ~163 kcal / ~9,7 g prot
 
-**Kevennetyt variaatiot:**
-- **(A) Omenasose-versio:** 60 g maapähkinävoita + 40 g omenasosetta. Koko satsi ~764 kcal / ~52 g prot; 1/6 = ~127 kcal / ~8,7 g prot.
+*(Choconut-siirappi on kaloriton — lisäys ei muuta makroja merkittävästi, ~4 kcal/100 ml.)*
+
+**Kevennetyt variaatiot (maapähkinävoin osittainen korvaus, ei vaadi erikoistuotteita):**
+- **(A) Omenasose-versio:** 60 g maapähkinävoita + 40 g omenasosetta muiden ainesten pysyessä samana. Koko satsi ~764 kcal / ~52 g prot; 1/6 = ~127 kcal / ~8,7 g prot.
 - **(B) Banaani-versio:** 3 banaania (2 sijaan) + 60 g maapähkinävoita. Koko satsi ~836 kcal / ~53 g prot; 1/6 = ~139 kcal / ~8,8 g prot.
 
-**Lisävinkki:** Barebells-patukka (55 g, 217 kcal / 16 g prot) paloina sekaan toimii suklaahippujen tilalla, mutta sulaa uunissa eikä pysy ehjänä — tuo makutaskuja. Banaanimaku sopii pohjaan hyvin.
+**Lisävinkki:** Barebells-patukka (55 g, 217 kcal / 16 g prot) paloina sekaan toimii suklaahippujen tilalla, mutta sulaa uunissa eikä pysy ehjänä hippuna — tuo makutaskuja. Banaanimaku sopii pohjaan hyvin.
 
 ---
 
@@ -605,6 +642,24 @@ Proteiinitehokkain jälkiruoka varastossa: 8,4 kcal per proteiinigramma (vrt. br
 **Valmistus:** Blenderoi tasaiseksi, lisää vettä kunnes notkeaa.
 
 **Makrot:** ~124 kcal / ~22 g prot
+
+---
+
+### Pikainen tomaattikastike
+*Uunipizzan / pastan pohjaksi · ~200 g erä*
+
+**Soveltuu:** Curry-lohipastaan, rahkapohja-pizzaan ja muuhun pastaan — tiivis, ei tee vuoasta vetistä.
+
+**Ainekset:**
+- 2 tomaattia, pilkottuna
+- ½ sipulia, pilkottuna
+- 30 g tomaattipyreetä
+- 1 tl tummaa ruokosokeria
+- Suola, mustapippuri, savupaprika, oregano
+
+**Valmistus:** Blenderoi tai hauduta (~8–10 min miedolla lämmöllä) kunnes kastike tiivistyy. Hauduttaminen poistaa ylimääräisen nesteen, jolloin kastike ei tee pohjasta/vuoasta vetistä.
+
+**Makrot:** koko erä (~200 g) ~96 kcal / ~3,5 g prot
 
 ---
 

@@ -18,6 +18,8 @@ Tiedostonimi kertoo reseptin. Esimerkkejä:
 | `mausteinen-jauhelihapata.jpg` | Mausteinen jauhelihapata |
 | `intialainen-jauhelihakeema.jpg` / `keema.jpg` | Intialainen jauhelihakeema |
 | `proteiini-porkkanakakku.jpg` | Proteiini-porkkanakakku |
+| `curry-lohipasta.jpg` / `lohipasta.jpg` | Curry-lohipasta |
+| `brownie-2.jpg` (prosessi) | Brownie — main-kuva erikseen myöhemmin |
 
 Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 
