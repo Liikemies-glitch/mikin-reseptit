@@ -1408,7 +1408,7 @@
               "items": []
             }
           ],
-          "rating": null,
+          "rating": 9,
           "id": "kastikkeet-6",
           "images": [],
           "image": null
@@ -1808,7 +1808,7 @@
       "title": "Pikainen tomaattikastike",
       "meta": "Uunipizzan / pastan pohjaksi · ~200 g erä",
       "macros": "koko erä (~200 g) ~96 kcal / ~3,5 g prot *Kaikki resept…",
-      "rating": null,
+      "rating": 9,
       "image": null,
       "images": []
     }
