@@ -797,8 +797,13 @@
           ],
           "rating": 7,
           "id": "paaruuat-15",
-          "images": [],
-          "image": null
+          "images": [
+            "images/kalapasta 2.jpeg",
+            "images/kalapasta 3.jpeg",
+            "images/kalapasta ready meal.jpeg",
+            "images/kalapasta.jpeg"
+          ],
+          "image": "images/kalapasta 2.jpeg"
         }
       ],
       "table": null,
@@ -947,7 +952,10 @@
           "rating": 9,
           "id": "jalkiruoat-0",
           "images": [
-            "images/brownie.jpeg"
+            "images/brownie.jpeg",
+            "images/protsku brownie 2.jpeg",
+            "images/protsku brownie 3.jpeg",
+            "images/protsku brownie 4.jpeg"
           ],
           "image": "images/brownie.jpeg"
         },
@@ -1621,8 +1629,13 @@
       "meta": "2 annosta",
       "macros": "koko resepti ~1331 kcal / ~97 g prot · 2 ann: ~666 kcal…",
       "rating": 7,
-      "image": null,
-      "images": []
+      "image": "images/kalapasta 2.jpeg",
+      "images": [
+        "images/kalapasta 2.jpeg",
+        "images/kalapasta 3.jpeg",
+        "images/kalapasta ready meal.jpeg",
+        "images/kalapasta.jpeg"
+      ]
     },
     {
       "kind": "recipe",
@@ -1659,7 +1672,10 @@
       "rating": 9,
       "image": "images/brownie.jpeg",
       "images": [
-        "images/brownie.jpeg"
+        "images/brownie.jpeg",
+        "images/protsku brownie 2.jpeg",
+        "images/protsku brownie 3.jpeg",
+        "images/protsku brownie 4.jpeg"
       ]
     },
     {
