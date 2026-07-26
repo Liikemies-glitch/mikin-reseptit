@@ -22,6 +22,11 @@ Käytä tätä, kun käyttäjä pyytää reseptisuosituksia tai valmistusohjeita
 6. **Kieli:** vastaa käyttäjän kielellä (yleensä suomi).
 7. **Linkitä** tarvittaessa UI-reseptiin: `https://liikemies-glitch.github.io/mikin-reseptit/?r=<id>` (id löytyy JSONista, esim. `paaruuat-0`).
 
+## Reseptien kirjoittaminen (`reseptikirja.md`)
+
+- **Annos-sarake / `meta`:** lähtökohtaisesti **aina** kerro kuinka monta annosta reseptistä tulee (esim. `*2 annosta · 8/10*` tai `*1–3 annosta · …*`). Älä jätä annosmäärää pois.
+- Arvosana `N/10` meta-rivillä → JSON-kenttä `rating`.
+
 ## JSON-rakenne (tiivis)
 
 - `sections[].name` — kategoria (Pääruoat, Aamupalat, Jälkiruoat, Kastikkeet ja soosit)

@@ -461,7 +461,7 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 ---
 
 ### Proteiini-brownie
-*jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
+*1–3 annosta · jauhoton, munanvalkuaispohjainen — ei sama kuin Banaanibrownie*
 
 **Ainekset:**
 - 6 isoa munanvalkuaista (n. 200 g)
