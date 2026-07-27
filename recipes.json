@@ -1188,6 +1188,47 @@
           "image": null
         },
         {
+          "title": "Nektariinipirtelö",
+          "meta": "1 annos",
+          "blocks": [
+            {
+              "type": "section",
+              "label": "Ainekset",
+              "content": "",
+              "items": [
+                "400 g maitorahkaa",
+                "2 nektariinia",
+                "30 g heraproteiinijauhetta (vanilja)",
+                "~1 tl vaniljauutetta",
+                "1 rkl makeutusainetta",
+                "2 tl kanelia"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valmistus",
+              "content": "Blenderoi kaikki tasaiseksi. Valmis!",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Vinkki",
+              "content": "Sairaan hyvä.",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Makrot",
+              "content": "~495 kcal / ~70 g prot (arvio).",
+              "items": []
+            }
+          ],
+          "rating": 10,
+          "id": "jalkiruoat-5",
+          "images": [],
+          "image": null
+        },
+        {
           "title": "Mikin rahkakakku",
           "meta": "~4 annosta · WIP",
           "blocks": [
@@ -1225,7 +1266,7 @@
             }
           ],
           "rating": 6,
-          "id": "jalkiruoat-5",
+          "id": "jalkiruoat-6",
           "images": [],
           "image": null
         }
@@ -1802,6 +1843,18 @@
     {
       "kind": "recipe",
       "id": "jalkiruoat-5",
+      "sectionId": "jalkiruoat",
+      "section": "Jälkiruoat",
+      "title": "Nektariinipirtelö",
+      "meta": "1 annos",
+      "macros": "~495 kcal / ~70 g prot (arvio).",
+      "rating": 10,
+      "image": null,
+      "images": []
+    },
+    {
+      "kind": "recipe",
+      "id": "jalkiruoat-6",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Mikin rahkakakku",

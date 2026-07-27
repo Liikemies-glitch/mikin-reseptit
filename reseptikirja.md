@@ -574,6 +574,25 @@ Proteiinitehokkain jälkiruoka varastossa: 8,4 kcal per proteiinigramma (vrt. br
 
 ---
 
+### Nektariinipirtelö
+*1 annos · 10/10*
+
+**Ainekset:**
+- 400 g maitorahkaa
+- 2 nektariinia
+- 30 g heraproteiinijauhetta (vanilja)
+- ~1 tl vaniljauutetta
+- 1 rkl makeutusainetta
+- 2 tl kanelia
+
+**Valmistus:** Blenderoi kaikki tasaiseksi. Valmis!
+
+**Vinkki:** Sairaan hyvä.
+
+**Makrot:** ~495 kcal / ~70 g prot (arvio).
+
+---
+
 ### Mikin rahkakakku
 *~4 annosta · WIP · 6/10*
 
