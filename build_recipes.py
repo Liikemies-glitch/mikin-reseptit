@@ -48,6 +48,13 @@ FILENAME_ALIASES = {
     "kanatortilla": "kanatortillat",
     "kanatortillat": "kanatortillat",
     "taytteet": "kanatortillat",
+    "kauratortilla": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "kaura-tortilla": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "rulla-main": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "rulla-tarjoiluehdotus": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "koko-rulla": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "jauheliha-maustettu": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
+    "valkosipulisoosi": "kauratortilla-jauhelihalla-ja-valkosipulisoosilla",
     "jauhelihapata": "mausteinen-jauhelihapata",
     "keema": "intialainen-jauhelihakeema",
     "jauhelihakeema": "intialainen-jauhelihakeema",
@@ -81,6 +88,8 @@ IMAGE_SECONDARY_HINTS = (
     "frosting",
     "prep",
     "vaihe",
+    "maustettu",
+    "tarjoiluehdotus",
 )
 
 KNOWN_LABELS = (
@@ -256,7 +265,7 @@ def image_rank(path: str) -> tuple[int, str]:
     name = slugify(Path(path).stem)
     tokens = name.split("-")
     secondary = any(hint in name for hint in IMAGE_SECONDARY_HINTS)
-    main_shot = tokens[:1] == ["main"] or "main-kuva" in name
+    main_shot = "main" in tokens or "main-kuva" in name
     plated = any(
         h in name
         for h in (
@@ -267,6 +276,8 @@ def image_rank(path: str) -> tuple[int, str]:
             "readymeal",
             "lautanen",
             "valmis",
+            "koko-rulla",
+            "rulla",
         )
     )
     if secondary:

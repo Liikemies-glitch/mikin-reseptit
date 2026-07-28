@@ -475,6 +475,91 @@
           "image": "images/kanatortilla.webp"
         },
         {
+          "title": "Kauratortilla jauhelihalla ja valkosipulisoosilla",
+          "meta": "2 annosta",
+          "blocks": [
+            {
+              "type": "section",
+              "label": "Pohja",
+              "content": "",
+              "items": [
+                "100 g maitorahkaa",
+                "70 g kaurahiutaleita (blenderoi jauhoksi)",
+                "1 tl leivinjauhetta",
+                "Suola, oregano, sipulijauhe maun mukaan",
+                "Ruisjauhoa kaulimiseen (~15 g)"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Täyte",
+              "content": "",
+              "items": [
+                "270 g naudan jauhelihaa 10 %",
+                "70 g sipulia",
+                "1 tl paprikaa",
+                "1 tl juustokuminaa",
+                "½ tl kurkumaa",
+                "¼ tl pippuria",
+                "Chiliä maun mukaan",
+                "¼ tl kuivattua inkivääriä",
+                "0,5 dl soijakastiketta",
+                "0,5 dl vettä",
+                "1 rkl maissitärkkelystä (suurustukseen)"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valkosipulisoosi",
+              "content": "",
+              "items": [
+                "170 g Fit rahkajogurttia",
+                "Valkosipulidippijauhemix maun mukaan"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Täytteet ja tarjoilu (per annos)",
+              "content": "",
+              "items": [
+                "Kurkkua",
+                "Jääsalaattia",
+                "Tomaattia",
+                "1 porkkana tikkuina",
+                "150 g raejuustoa"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valmistus",
+              "content": "",
+              "items": [],
+              "steps": [
+                "**Pohja:** Sekoita maitorahka, kaurahiutaleista blenderoitu jauho, leivinjauhe ja mausteet tasaiseksi taikinaksi. Kauli ruisjauhoilla kevyesti jauhotetulla pinnalla niin isoksi levyksi, että koko täyte mahtuu sisään. Kypsennä 225 °C uunissa 6–8 minuuttia.",
+                "**Täyte:** Ruskista jauheliha pannulla. Lisää sipuli ja kuullota. Mausta paprikalla, juustokuminalla, kurkumalla, pippurilla, chilillä ja inkiväärillä.",
+                "Sekoita erillisessä kulhossa soijakastike ja vesi. Liuota maissitärkkelys pieneen määrään kylmää vettä, lisää soija-vesiseokseen ja kaada jauhelihan sekaan. Anna kastikkeen suurustua ja sekoittua tasaisesti lihan joukkoon.",
+                "**Kokoaminen:** Levitä täyte kypsälle pohjalle. Lisää valkosipulisoosi (Fit rahkajogurtti + valkosipulidippijauhemix). Lisää kurkku, jääsalaatti ja tomaatti. Kääri tiiviiksi rullaksi ja leikkaa kahtia.",
+                "**Tarjoilu:** Tarjoa kumpikin puolikas omana annoksenaan, kaverina 1 porkkana tikkuina ja 150 g raejuustoa."
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Makrot",
+              "content": "~672 kcal / ~67 g prot per annos (½ rullaa + porkkana + 150 g raejuustoa).",
+              "items": []
+            }
+          ],
+          "rating": 8,
+          "id": "paaruuat-10",
+          "images": [
+            "images/rulla_main.webp",
+            "images/koko rulla.webp",
+            "images/jauheliha maustettu.webp",
+            "images/rulla_tarjoiluehdotus.webp"
+          ],
+          "image": "images/rulla_main.webp"
+        },
+        {
           "title": "Teriyaki-jauhelihaperunavuoka",
           "meta": "~4 annosta",
           "blocks": [
@@ -525,7 +610,7 @@
             }
           ],
           "rating": 9,
-          "id": "paaruuat-10",
+          "id": "paaruuat-11",
           "images": [],
           "image": null
         },
@@ -571,7 +656,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-11",
+          "id": "paaruuat-12",
           "images": [
             "images/pizza2.webp"
           ],
@@ -637,7 +722,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-12",
+          "id": "paaruuat-13",
           "images": [
             "images/kebabbia.webp"
           ],
@@ -675,7 +760,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-13",
+          "id": "paaruuat-14",
           "images": [],
           "image": null
         },
@@ -735,7 +820,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-14",
+          "id": "paaruuat-15",
           "images": [],
           "image": null
         },
@@ -796,7 +881,7 @@
             }
           ],
           "rating": 7,
-          "id": "paaruuat-15",
+          "id": "paaruuat-16",
           "images": [
             "images/kalapasta ready meal.webp",
             "images/kalapasta 2.webp",
@@ -1670,6 +1755,23 @@
       "id": "paaruuat-10",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
+      "title": "Kauratortilla jauhelihalla ja valkosipulisoosilla",
+      "meta": "2 annosta",
+      "macros": "~672 kcal / ~67 g prot per annos (½ rullaa + porkkana +…",
+      "rating": 8,
+      "image": "images/rulla_main.webp",
+      "images": [
+        "images/rulla_main.webp",
+        "images/koko rulla.webp",
+        "images/jauheliha maustettu.webp",
+        "images/rulla_tarjoiluehdotus.webp"
+      ]
+    },
+    {
+      "kind": "recipe",
+      "id": "paaruuat-11",
+      "sectionId": "paaruuat",
+      "section": "Pääruoat",
       "title": "Teriyaki-jauhelihaperunavuoka",
       "meta": "~4 annosta",
       "macros": "koko erä ~1905 kcal / ~175 g prot → per annos (4) ~476…",
@@ -1679,7 +1781,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-11",
+      "id": "paaruuat-12",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Rahkapohja-pizza",
@@ -1693,7 +1795,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-12",
+      "id": "paaruuat-13",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Rullakebab",
@@ -1707,7 +1809,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-13",
+      "id": "paaruuat-14",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Tonnikalamelt ruisleipä",
@@ -1719,7 +1821,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-14",
+      "id": "paaruuat-15",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Marokkolainen kanapata",
@@ -1731,7 +1833,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-15",
+      "id": "paaruuat-16",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Curry-lohipasta",

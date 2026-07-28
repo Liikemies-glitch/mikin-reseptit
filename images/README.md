@@ -23,6 +23,8 @@ Tiedostonimi kertoo reseptin. Esimerkkejä:
 | `main kuva kengänpohjabrownie.jpg` | Kengänpohjabrownie (pääkuva) |
 | `kengänpohjabrownie valmis.jpg` | Kengänpohjabrownie |
 | `protsku brownie 2.jpg` | Kengänpohjabrownie (prosessi) |
+| `rulla_main.jpg` | Kauratortilla jauhelihalla… (pääkuva) |
+| `koko rulla.jpg` / `jauheliha maustettu.jpg` | Kauratortilla jauhelihalla… |
 
 Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 
