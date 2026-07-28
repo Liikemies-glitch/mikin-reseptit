@@ -31,4 +31,5 @@ Etusivu `https://mikinreseptit.fi/` on JavaScript-SPA: HTML-kuori ei sisällä r
 
 ## Kuvat
 
-Ateriakuvat ovat `images/`-kansiossa; JSON-kentät `image` / `images`. Nimeäminen: `images/README.md`.
+Ateriakuvat ovat `images/`-kansiossa (mieluiten `.webp`); JSON-kentät `image` / `images`. Nimeäminen: `images/README.md`.
+Staattiset HTML-reseptit: `https://mikinreseptit.fi/r/<id>.html`

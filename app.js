@@ -72,19 +72,20 @@ function imageSrc(src) {
   return escapeHtml(encodeURI(src));
 }
 
-function renderThumb(src) {
+function renderThumb(src, title = "") {
   if (!src) {
     return `
     <div class="cell cell--thumb">
       <span class="thumb thumb--pending" aria-hidden="true">Kuva<br />tulossa</span>
     </div>`;
   }
+  const alt = title ? escapeHtml(title) : "";
   return `
     <div class="cell cell--thumb">
       <img
         class="thumb"
         src="${imageSrc(src)}"
-        alt=""
+        alt="${alt}"
         loading="lazy"
         decoding="async"
       />
@@ -105,10 +106,10 @@ function renderGallery(images, title) {
               type="button"
               role="listitem"
               data-gallery-src="${imageSrc(src)}"
-              aria-label="Kuva ${i + 1}"
+              aria-label="${escapeHtml(title)} — kuva ${i + 1}"
               aria-pressed="${i === 0 ? "true" : "false"}"
             >
-              <img src="${imageSrc(src)}" alt="" loading="lazy" decoding="async" />
+              <img src="${imageSrc(src)}" alt="${escapeHtml(title)} — kuva ${i + 1}" loading="lazy" decoding="async" />
             </button>`
             )
             .join("")}
@@ -136,7 +137,7 @@ function renderRecipeRow(row) {
         data-id="${escapeHtml(row.id)}"
         aria-label="${escapeHtml(row.title)}"
       >
-        ${renderThumb(row.image)}
+        ${renderThumb(row.image, row.title)}
         <div class="cell cell--rating">${rating}</div>
         <div class="cell cell__title">${escapeHtml(row.title)}</div>
         <div class="cell">${escapeHtml(row.meta || "—")}</div>
@@ -332,7 +333,7 @@ function goBackToIndex() {
 }
 
 async function init() {
-  const res = await fetch("./recipes.json?v=80");
+  const res = await fetch("./recipes.json?v=81");
   state.data = await res.json();
 
   document.title = state.data.brand

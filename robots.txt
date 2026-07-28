@@ -1,8 +1,26 @@
 # Human UI is JS-rendered. Prefer static recipe sources for bots/agents.
+# Static HTML recipes: https://mikinreseptit.fi/r/
+# AI index: https://mikinreseptit.fi/llms.txt
 User-agent: *
 Allow: /
 
-# Preferred entry for AI agents
-# https://mikinreseptit.fi/llms.txt
+# AI / answer-engine crawlers — allow retrieval of public recipes
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://mikinreseptit.fi/sitemap.xml

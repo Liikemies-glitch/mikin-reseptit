@@ -32,3 +32,5 @@ Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 2. Markdownissa: `**Kuvat:** rahkapohja-pizza.jpg, rahkapohja-pizza-2.jpg`
 
 Tuettu: `.jpg` `.jpeg` `.png` `.webp` `.gif`
+
+Kuvaoptimi: `python optimize_images.py` (max 1600px + WebP). Build suosii `.webp`-tiedostoja kun sekä jpeg/png että webp ovat olemassa.

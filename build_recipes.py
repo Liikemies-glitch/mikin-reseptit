@@ -18,7 +18,7 @@ SITEMAP_PATH = ROOT / "sitemap.xml"
 STATIC_RECIPE_DIR = ROOT / "r"
 SITE_URL = "https://mikinreseptit.fi"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
-DEFAULT_OG_IMAGE = f"{SITE_URL}/images/pizza2.jpeg"
+DEFAULT_OG_IMAGE = f"{SITE_URL}/images/pizza2.webp"
 
 SECTION_IDS = {
     "Pääruoat": "paaruuat",
@@ -314,8 +314,25 @@ def discover_images_by_slug(known_slugs: set[str] | None = None) -> dict[str, li
             add(chosen, path)
 
     for slug, paths in by_slug.items():
-        by_slug[slug] = sorted(paths, key=image_rank)
+        by_slug[slug] = sorted(prefer_webp_variants(paths), key=image_rank)
     return by_slug
+
+
+def prefer_webp_variants(paths: list[str]) -> list[str]:
+    """If foo.webp and foo.jpeg both exist, keep only the WebP for delivery."""
+    by_stem: dict[str, list[str]] = {}
+    for path in paths:
+        stem = Path(path).stem.lower()
+        by_stem.setdefault(stem, []).append(path)
+
+    preferred: list[str] = []
+    for stem_paths in by_stem.values():
+        webps = [p for p in stem_paths if Path(p).suffix.lower() == ".webp"]
+        if webps:
+            preferred.extend(webps)
+            continue
+        preferred.extend(stem_paths)
+    return preferred
 
 
 def attach_recipe_images(sections: list[dict]) -> None:
@@ -333,7 +350,7 @@ def attach_recipe_images(sections: list[dict]) -> None:
                 for path in src:
                     if path not in images:
                         images.append(path)
-            images.sort(key=image_rank)
+            images = sorted(prefer_webp_variants(images), key=image_rank)
             recipe["images"] = images
             recipe["image"] = images[0] if images else None
 
@@ -766,6 +783,9 @@ def write_homepage_json_ld(data: dict) -> None:
 
 
 def write_sitemap(data: dict) -> None:
+    from datetime import datetime, timezone
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     urls = [
         (f"{SITE_URL}/", "1.0", "weekly"),
         (f"{SITE_URL}/reseptikirja.md", "0.9", "weekly"),
@@ -774,9 +794,9 @@ def write_sitemap(data: dict) -> None:
         (f"{SITE_URL}/AGENTS.md", "0.5", "monthly"),
         (f"{SITE_URL}/r/", "0.8", "weekly"),
     ]
+    # Only canonical static recipe URLs — SPA ?r= duplicates stay out of the sitemap.
     for row in data.get("index") or []:
         urls.append((f"{SITE_URL}/r/{row['id']}.html", "0.8", "weekly"))
-        urls.append((f"{SITE_URL}/?r={row['id']}", "0.6", "weekly"))
 
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -787,6 +807,7 @@ def write_sitemap(data: dict) -> None:
             [
                 "  <url>",
                 f"    <loc>{html_escape(loc)}</loc>",
+                f"    <lastmod>{now}</lastmod>",
                 f"    <changefreq>{changefreq}</changefreq>",
                 f"    <priority>{priority}</priority>",
                 "  </url>",

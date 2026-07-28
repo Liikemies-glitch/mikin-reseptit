@@ -36,7 +36,7 @@ https://mikinreseptit.fi/reseptikirja.md
 | `sitemap.xml` | Hakukone-sitemap (generoidaan buildissa) |
 | `r/` | Staattiset reseptisivut hakukoneille (generoidaan buildissa) |
 
-Kuvien jälkeen: `python3 build_recipes.py`
+Kuvien jälkeen: `python optimize_images.py` sitten `python build_recipes.py`
 
 ## Paikallinen ajo
 
