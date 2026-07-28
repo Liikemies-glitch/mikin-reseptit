@@ -33,6 +33,8 @@ https://mikinreseptit.fi/reseptikirja.md
 | `images/` | Ateriakuvat (nimeä reseptin mukaan, ks. `images/README.md`) |
 | `llms.txt` | Agenttien sisällysluettelo |
 | `AGENTS.md` | Agentin käyttöohje |
+| `sitemap.xml` | Hakukone-sitemap (generoidaan buildissa) |
+| `r/` | Staattiset reseptisivut hakukoneille (generoidaan buildissa) |
 
 Kuvien jälkeen: `python3 build_recipes.py`
 

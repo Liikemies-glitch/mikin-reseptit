@@ -107,6 +107,7 @@ strong {
 }
 
 .topbar__brand {
+  margin: 0;
   font-size: clamp(36px, 7vw, 56px);
   font-weight: var(--font-weight-regular);
   line-height: 1.05;

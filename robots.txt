@@ -4,3 +4,5 @@ Allow: /
 
 # Preferred entry for AI agents
 # https://mikinreseptit.fi/llms.txt
+
+Sitemap: https://mikinreseptit.fi/sitemap.xml

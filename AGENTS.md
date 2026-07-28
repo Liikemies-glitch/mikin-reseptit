@@ -20,7 +20,7 @@ Käytä tätä, kun käyttäjä pyytää reseptisuosituksia tai valmistusohjeita
 4. **Valmistusohjeet** ota vain lähteen `Valmistus`-osiosta. Jos ohje puuttuu, sano se suoraan.
 5. **Makrot** ovat arvioita — kerro se lyhyesti.
 6. **Kieli:** vastaa käyttäjän kielellä (yleensä suomi).
-7. **Linkitä** tarvittaessa UI-reseptiin: `https://mikinreseptit.fi/?r=<id>` (id löytyy JSONista, esim. `paaruuat-0`).
+7. **Linkitä** tarvittaessa UI-reseptiin: `https://mikinreseptit.fi/?r=<id>` tai staattiseen sivuun `https://mikinreseptit.fi/r/<id>.html` (id löytyy JSONista, esim. `paaruuat-0`).
 
 ## Reseptien kirjoittaminen (`reseptikirja.md`)
 

@@ -271,6 +271,9 @@ function paintIndex() {
   els.backBtn.hidden = true;
   els.filter.hidden = false;
   els.count.hidden = false;
+  document.title = state.data?.brand
+    ? `${state.data.brand} — proteiinipainotteiset reseptit`
+    : "Mikin Reseptikirja — proteiinipainotteiset reseptit";
   window.scrollTo(0, 0);
 }
 
@@ -292,6 +295,12 @@ function paintDetail(id) {
     found.type === "table"
       ? renderTable(found.section)
       : renderRecipe(found.section, found.recipe);
+
+  if (found.type === "recipe") {
+    document.title = `${found.recipe.title} — Mikin Reseptikirja`;
+  } else {
+    document.title = `${found.section.name} — Mikin Reseptikirja`;
+  }
 
   window.scrollTo(0, 0);
   return true;
@@ -323,10 +332,12 @@ function goBackToIndex() {
 }
 
 async function init() {
-  const res = await fetch("./recipes.json?v=79");
+  const res = await fetch("./recipes.json?v=80");
   state.data = await res.json();
 
-  document.title = state.data.brand || state.data.title;
+  document.title = state.data.brand
+    ? `${state.data.brand} — proteiinipainotteiset reseptit`
+    : "Mikin Reseptikirja — proteiinipainotteiset reseptit";
   // Keep static agent URLs in the HTML; only prepend book footer/intro above them.
   const intro = state.data.footer || state.data.intro || "";
   if (intro && els.footerNote) {

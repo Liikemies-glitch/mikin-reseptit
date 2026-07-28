@@ -17,6 +17,7 @@ Etusivu `https://mikinreseptit.fi/` on JavaScript-SPA: HTML-kuori ei sisällä r
 ## Sivusto
 
 - https://mikinreseptit.fi/ — hakemisto ihmisille (vaatii JS)
+- https://mikinreseptit.fi/r/ — staattiset reseptisivut (HTML, hakukoneille)
 - https://github.com/Liikemies-glitch/mikin-reseptit — lähdekoodi
 
 ## Käyttöohje agentille

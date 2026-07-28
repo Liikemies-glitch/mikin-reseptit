@@ -13,7 +13,12 @@ MD_PATH = ROOT / "reseptikirja.md"
 OUT_PATH = ROOT / "recipes.json"
 IMAGES_DIR = ROOT / "images"
 MANIFEST_PATH = IMAGES_DIR / "manifest.json"
+INDEX_HTML_PATH = ROOT / "index.html"
+SITEMAP_PATH = ROOT / "sitemap.xml"
+STATIC_RECIPE_DIR = ROOT / "r"
+SITE_URL = "https://mikinreseptit.fi"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+DEFAULT_OG_IMAGE = f"{SITE_URL}/images/pizza2.jpeg"
 
 SECTION_IDS = {
     "Pääruoat": "paaruuat",
@@ -607,10 +612,355 @@ def main() -> None:
     OUT_PATH.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    write_sitemap(data)
+    write_homepage_json_ld(data)
+    n_static = write_static_recipe_pages(data)
     n = len(data["index"])
     print(f"Wrote {OUT_PATH.name}: {len(data['sections'])} sections, {n} index rows")
+    print(f"Wrote {SITEMAP_PATH.name}, homepage JSON-LD, {n_static} static pages in r/")
     for s in data["sections"]:
         print(f"  - {s['id']}: {s['name']} ({len(s['recipes'])} recipes)")
+
+
+def html_escape(value: object) -> str:
+    return (
+        str(value if value is not None else "")
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def absolute_url(path: str | None) -> str | None:
+    if not path:
+        return None
+    if path.startswith("http://") or path.startswith("https://"):
+        return path
+    return f"{SITE_URL}/{path.lstrip('./')}"
+
+
+def block_items(blocks: list[dict], label: str) -> list[str]:
+    for block in blocks or []:
+        if block.get("label") == label:
+            items = list(block.get("items") or [])
+            if block.get("content"):
+                items.insert(0, block["content"])
+            return [str(x).strip() for x in items if str(x).strip()]
+    return []
+
+
+def block_steps(blocks: list[dict]) -> list[str]:
+    for block in blocks or []:
+        if block.get("label") == "Valmistus":
+            steps = [str(s).strip() for s in (block.get("steps") or []) if str(s).strip()]
+            if steps:
+                return steps
+            if block.get("content"):
+                return [str(block["content"]).strip()]
+            return [str(x).strip() for x in (block.get("items") or []) if str(x).strip()]
+    return []
+
+
+def recipe_description(recipe: dict) -> str:
+    parts = []
+    if recipe.get("meta"):
+        parts.append(str(recipe["meta"]))
+    macros = extract_macros(recipe.get("blocks") or [])
+    if macros:
+        parts.append(macros)
+    if not parts:
+        parts.append(f"{recipe['title']} — Mikin Reseptikirja")
+    text = " · ".join(parts)
+    return text if len(text) <= 160 else text[:157].rstrip() + "…"
+
+
+def recipe_schema(recipe: dict, section_name: str) -> dict:
+    ingredients = block_items(recipe.get("blocks") or [], "Ainekset")
+    steps = block_steps(recipe.get("blocks") or [])
+    images = [absolute_url(p) for p in (recipe.get("images") or []) if absolute_url(p)]
+    if not images and recipe.get("image"):
+        img = absolute_url(recipe["image"])
+        if img:
+            images = [img]
+
+    schema: dict = {
+        "@type": "Recipe",
+        "@id": f"{SITE_URL}/r/{recipe['id']}.html#recipe",
+        "name": recipe["title"],
+        "url": f"{SITE_URL}/r/{recipe['id']}.html",
+        "description": recipe_description(recipe),
+        "inLanguage": "fi",
+        "recipeCategory": section_name,
+        "author": {"@type": "Person", "name": "Mikki"},
+        "isPartOf": {"@type": "WebSite", "name": "Mikin Reseptikirja", "url": SITE_URL},
+    }
+    if images:
+        schema["image"] = images if len(images) > 1 else images[0]
+    if ingredients:
+        schema["recipeIngredient"] = ingredients
+    if steps:
+        schema["recipeInstructions"] = [
+            {"@type": "HowToStep", "position": i + 1, "text": step}
+            for i, step in enumerate(steps)
+        ]
+    return schema
+
+
+def homepage_graph(data: dict) -> dict:
+    elements = []
+    for i, row in enumerate(data.get("index") or [], start=1):
+        elements.append(
+            {
+                "@type": "ListItem",
+                "position": i,
+                "url": f"{SITE_URL}/r/{row['id']}.html",
+                "name": row["title"],
+            }
+        )
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": f"{SITE_URL}/#website",
+                "name": "Mikin Reseptikirja",
+                "url": f"{SITE_URL}/",
+                "inLanguage": "fi",
+                "description": (
+                    "Proteiinipainotteinen reseptikirja fat loss -tavoitteeseen: "
+                    "korkea proteiini, kontrolloidut kalorit, arvosanat ja makrot."
+                ),
+                "publisher": {"@type": "Person", "name": "Mikki"},
+            },
+            {
+                "@type": "ItemList",
+                "@id": f"{SITE_URL}/#recipes",
+                "name": "Mikin reseptit",
+                "numberOfItems": len(elements),
+                "itemListElement": elements,
+            },
+        ],
+    }
+
+
+def write_homepage_json_ld(data: dict) -> None:
+    if not INDEX_HTML_PATH.is_file():
+        print("Skip JSON-LD inject: index.html missing")
+        return
+    html = INDEX_HTML_PATH.read_text(encoding="utf-8")
+    start = "<!-- BUILD:JSON-LD -->"
+    end = "<!-- /BUILD:JSON-LD -->"
+    if start not in html or end not in html:
+        print("Skip JSON-LD inject: markers missing in index.html")
+        return
+    payload = json.dumps(homepage_graph(data), ensure_ascii=False, indent=2)
+    block = (
+        f"{start}\n"
+        f'    <script type="application/ld+json">\n{payload}\n    </script>\n'
+        f"    {end}"
+    )
+    before, rest = html.split(start, 1)
+    _, after = rest.split(end, 1)
+    INDEX_HTML_PATH.write_text(before + block + after, encoding="utf-8")
+
+
+def write_sitemap(data: dict) -> None:
+    urls = [
+        (f"{SITE_URL}/", "1.0", "weekly"),
+        (f"{SITE_URL}/reseptikirja.md", "0.9", "weekly"),
+        (f"{SITE_URL}/recipes.json", "0.8", "weekly"),
+        (f"{SITE_URL}/llms.txt", "0.7", "monthly"),
+        (f"{SITE_URL}/AGENTS.md", "0.5", "monthly"),
+        (f"{SITE_URL}/r/", "0.8", "weekly"),
+    ]
+    for row in data.get("index") or []:
+        urls.append((f"{SITE_URL}/r/{row['id']}.html", "0.8", "weekly"))
+        urls.append((f"{SITE_URL}/?r={row['id']}", "0.6", "weekly"))
+
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for loc, priority, changefreq in urls:
+        lines.extend(
+            [
+                "  <url>",
+                f"    <loc>{html_escape(loc)}</loc>",
+                f"    <changefreq>{changefreq}</changefreq>",
+                f"    <priority>{priority}</priority>",
+                "  </url>",
+            ]
+        )
+    lines.append("</urlset>")
+    lines.append("")
+    SITEMAP_PATH.write_text("\n".join(lines), encoding="utf-8")
+
+
+def render_static_blocks(blocks: list[dict]) -> str:
+    parts: list[str] = []
+    for block in blocks or []:
+        label = block.get("label") or ""
+        parts.append(f"<h2>{html_escape(label)}</h2>")
+        if block.get("content"):
+            parts.append(f"<p>{html_escape(block['content'])}</p>")
+        items = block.get("items") or []
+        steps = block.get("steps") or []
+        if items:
+            parts.append("<ul>")
+            for item in items:
+                parts.append(f"<li>{html_escape(item)}</li>")
+            parts.append("</ul>")
+        if steps:
+            parts.append("<ol>")
+            for step in steps:
+                text = step.get("text") if isinstance(step, dict) else step
+                parts.append(f"<li>{html_escape(text)}</li>")
+            parts.append("</ol>")
+    return "\n".join(parts)
+
+
+def write_static_recipe_pages(data: dict) -> int:
+    STATIC_RECIPE_DIR.mkdir(exist_ok=True)
+    keep: set[str] = {"index.html"}
+    count = 0
+
+    listing_rows = []
+    for section in data.get("sections") or []:
+        for recipe in section.get("recipes") or []:
+            rid = recipe["id"]
+            keep.add(f"{rid}.html")
+            page_url = f"{SITE_URL}/r/{rid}.html"
+            spa_url = f"{SITE_URL}/?r={rid}"
+            desc = recipe_description(recipe)
+            image = absolute_url(recipe.get("image")) or DEFAULT_OG_IMAGE
+            schema = {
+                "@context": "https://schema.org",
+                "@graph": [
+                    recipe_schema(recipe, section["name"]),
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Mikin Reseptikirja",
+                                "item": f"{SITE_URL}/",
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": section["name"],
+                                "item": f"{SITE_URL}/r/",
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 3,
+                                "name": recipe["title"],
+                                "item": page_url,
+                            },
+                        ],
+                    },
+                ],
+            }
+            meta_bits = []
+            if isinstance(recipe.get("rating"), int):
+                meta_bits.append(f"Arvosana {recipe['rating']}/10")
+            if recipe.get("meta"):
+                meta_bits.append(html_escape(recipe["meta"]))
+            rating_html = (
+                f'<p class="meta">{" · ".join(meta_bits)}</p>' if meta_bits else ""
+            )
+            img_html = (
+                f'<p><img src="{html_escape("../" + recipe["image"])}" alt="{html_escape(recipe["title"])}" width="800" loading="lazy" /></p>'
+                if recipe.get("image")
+                else ""
+            )
+            html = f"""<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{html_escape(recipe["title"])} — Mikin Reseptikirja</title>
+  <meta name="description" content="{html_escape(desc)}" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="{html_escape(page_url)}" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fi_FI" />
+  <meta property="og:site_name" content="Mikin Reseptikirja" />
+  <meta property="og:url" content="{html_escape(page_url)}" />
+  <meta property="og:title" content="{html_escape(recipe["title"])} — Mikin Reseptikirja" />
+  <meta property="og:description" content="{html_escape(desc)}" />
+  <meta property="og:image" content="{html_escape(image)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{html_escape(recipe["title"])} — Mikin Reseptikirja" />
+  <meta name="twitter:description" content="{html_escape(desc)}" />
+  <meta name="twitter:image" content="{html_escape(image)}" />
+  <script type="application/ld+json">
+{json.dumps(schema, ensure_ascii=False, indent=2)}
+  </script>
+  <style>
+    body {{ font-family: Georgia, "Times New Roman", serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }}
+    a {{ color: inherit; }}
+    .meta {{ color: #555; }}
+    img {{ max-width: 100%; height: auto; }}
+    nav {{ margin-bottom: 1.5rem; font-family: system-ui, sans-serif; font-size: 0.95rem; }}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../">Mikin Reseptikirja</a> ·
+    <a href="./">{html_escape(section["name"])}</a> ·
+    <a href="{html_escape(spa_url)}">Interaktiivinen näkymä</a>
+  </nav>
+  <article>
+    <h1>{html_escape(recipe["title"])}</h1>
+    {rating_html}
+    {img_html}
+    {render_static_blocks(recipe.get("blocks") or [])}
+  </article>
+</body>
+</html>
+"""
+            (STATIC_RECIPE_DIR / f"{rid}.html").write_text(html, encoding="utf-8")
+            listing_rows.append(
+                f'<li><a href="./{html_escape(rid)}.html">{html_escape(recipe["title"])}</a>'
+                f' <span class="meta">({html_escape(section["name"])})</span></li>'
+            )
+            count += 1
+
+    listing = f"""<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reseptit — Mikin Reseptikirja</title>
+  <meta name="description" content="Staattinen listaus Mikin Reseptikirjan resepteistä hakukoneille ja agenteille." />
+  <link rel="canonical" href="{SITE_URL}/r/" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <style>
+    body {{ font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }}
+    .meta {{ color: #555; }}
+  </style>
+</head>
+<body>
+  <p><a href="../">← Mikin Reseptikirja</a></p>
+  <h1>Reseptit</h1>
+  <p>Staattiset reseptisivut (indeksoitava HTML). Interaktiivinen hakemisto: <a href="../">etusivu</a>.</p>
+  <ul>
+    {"".join(listing_rows)}
+  </ul>
+</body>
+</html>
+"""
+    (STATIC_RECIPE_DIR / "index.html").write_text(listing, encoding="utf-8")
+
+    for path in STATIC_RECIPE_DIR.glob("*.html"):
+        if path.name not in keep:
+            path.unlink()
+
+    return count
 
 
 if __name__ == "__main__":
