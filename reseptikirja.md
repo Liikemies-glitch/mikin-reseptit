@@ -221,13 +221,13 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 
 **Valmistus:**
 1. Kuutioi kananrinta ja mausta oliiviöljyllä, suolalla, valkosipulijauheella, fajitamausteella ja limemehulla.
-2. Pilko sipulit, paprikat, tomaatti ja korianteri.
-3. Heitä sipuli ja paprikat uunipellille, mausta samoilla mausteilla kuin kana, sekoita. Laita pelti uuniin.
-4. Sekoita kastike kreikkalaisesta jogurtista, srirachasta, savupaprikasta ja suolasta.
-5. Kypsennä kasviksia uunissa ~20 min.
-6. Lisää kanakuutiot samalle pellille ja jatka uunissa ~30 min.
-7. Ota pelti uunista, sekoita joukkoon osa juustosta sekä tomaatti ja korianteri. Ripottele loput juustoraasteesta päälle ja grillaa vielä ~5 min.
-8. Ota uunista. Lado täytettä tortillan väliin, lusikoi jogurttikastike päälle, rullaa.
+2. Pilko sipulit, paprikat, tomaatti ja korianteri. Mausta sipuli ja paprika samoilla mausteilla kuin kana.
+3. Sekoita kastike kreikkalaisesta jogurtista, srirachasta, savupaprikasta ja suolasta.
+4. **Kypsennys on vaiheittainen** (uuni 200 °C): levitä maustetut sipuli ja paprika pellille → uuniin **~20 min**.
+5. Ota pelti ulos, lisää tomaatti joukkoon ja sekoita → takaisin uuniin **~10 min**.
+6. Ota pelti ulos, levitä kanakuutiot tasaisesti päälle → uuniin **15–20 min**.
+7. Ota pelti ulos, kytke grillivastukset täysille, ripottele juustoraaste päälle → grillaa **~5 min** kunnes juusto on sulanut ja kullanruskea.
+8. Sekoita korianteri joukkoon. Lado täytettä tortillan väliin, lusikoi jogurttikastike päälle, rullaa.
 
 **Makrot:** ~590 kcal / ~57 g prot per annos.
 
