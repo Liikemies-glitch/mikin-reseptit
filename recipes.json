@@ -1359,8 +1359,10 @@
           ],
           "rating": 10,
           "id": "jalkiruoat-6",
-          "images": [],
-          "image": null
+          "images": [
+            "images/hasselpahkina-ananaspirtelo-kuva.webp"
+          ],
+          "image": "images/hasselpahkina-ananaspirtelo-kuva.webp"
         },
         {
           "title": "Mikin rahkakakku",
@@ -2012,8 +2014,10 @@
       "meta": "1 annos",
       "macros": "~960 kcal / ~97 g prot (koko pirtelö).",
       "rating": 10,
-      "image": null,
-      "images": []
+      "image": "images/hasselpahkina-ananaspirtelo-kuva.webp",
+      "images": [
+        "images/hasselpahkina-ananaspirtelo-kuva.webp"
+      ]
     },
     {
       "kind": "recipe",
