@@ -638,6 +638,31 @@ Proteiinitehokkain jälkiruoka varastossa: 8,4 kcal per proteiinigramma (vrt. br
 
 ---
 
+### Maailman överein Hasselpähkinä-ananassuklaapirtelö
+*1 annos · 10/10*
+
+**Ainekset:**
+- 30 g hasselpähkinäjauhetta (Risenta Hasselnötsmjöl)
+- 40 g suklaanmakuista heraproteiinijauhetta
+- Loraus Choconut Sippa -makusiirappia (kaloriton)
+- 300 g kreikkalaista jogurttia
+- 200 g maitorahkaa
+- 140 g ananasmurskaa ananastäysmehussa, valutettuna
+- 1 dl kaurahiutaleita (~60 g)
+- Ripaus suolaa
+- Reilusti kanelia
+
+**Valmistus:**
+1. Lisää kaikki ainekset blenderiin.
+2. Blenderoi tasaiseksi pirtelöksi.
+3. Tarjoile heti.
+
+**Makrot:** ~960 kcal / ~97 g prot (koko pirtelö).
+
+**Huom:** Heraproteiinin makrot arvioitu suhteutettuna vakiotuotteeseen (30 g ≈ 113 kcal / 24 g prot). Eri merkki voi poiketa hieman.
+
+---
+
 ### Mikin rahkakakku
 *~4 annosta · WIP · 6/10*
 

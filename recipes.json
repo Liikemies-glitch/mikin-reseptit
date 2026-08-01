@@ -1314,6 +1314,55 @@
           "image": null
         },
         {
+          "title": "Maailman överein Hasselpähkinä-ananassuklaapirtelö",
+          "meta": "1 annos",
+          "blocks": [
+            {
+              "type": "section",
+              "label": "Ainekset",
+              "content": "",
+              "items": [
+                "30 g hasselpähkinäjauhetta (Risenta Hasselnötsmjöl)",
+                "40 g suklaanmakuista heraproteiinijauhetta",
+                "Loraus Choconut Sippa -makusiirappia (kaloriton)",
+                "300 g kreikkalaista jogurttia",
+                "200 g maitorahkaa",
+                "140 g ananasmurskaa ananastäysmehussa, valutettuna",
+                "1 dl kaurahiutaleita (~60 g)",
+                "Ripaus suolaa",
+                "Reilusti kanelia"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valmistus",
+              "content": "",
+              "items": [],
+              "steps": [
+                "Lisää kaikki ainekset blenderiin.",
+                "Blenderoi tasaiseksi pirtelöksi.",
+                "Tarjoile heti."
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Makrot",
+              "content": "~960 kcal / ~97 g prot (koko pirtelö).",
+              "items": []
+            },
+            {
+              "type": "section",
+              "label": "Huom",
+              "content": "Heraproteiinin makrot arvioitu suhteutettuna vakiotuotteeseen (30 g ≈ 113 kcal / 24 g prot). Eri merkki voi poiketa hieman.",
+              "items": []
+            }
+          ],
+          "rating": 10,
+          "id": "jalkiruoat-6",
+          "images": [],
+          "image": null
+        },
+        {
           "title": "Mikin rahkakakku",
           "meta": "~4 annosta · WIP",
           "blocks": [
@@ -1351,7 +1400,7 @@
             }
           ],
           "rating": 6,
-          "id": "jalkiruoat-6",
+          "id": "jalkiruoat-7",
           "images": [],
           "image": null
         }
@@ -1957,6 +2006,18 @@
     {
       "kind": "recipe",
       "id": "jalkiruoat-6",
+      "sectionId": "jalkiruoat",
+      "section": "Jälkiruoat",
+      "title": "Maailman överein Hasselpähkinä-ananassuklaapirtelö",
+      "meta": "1 annos",
+      "macros": "~960 kcal / ~97 g prot (koko pirtelö).",
+      "rating": 10,
+      "image": null,
+      "images": []
+    },
+    {
+      "kind": "recipe",
+      "id": "jalkiruoat-7",
       "sectionId": "jalkiruoat",
       "section": "Jälkiruoat",
       "title": "Mikin rahkakakku",
