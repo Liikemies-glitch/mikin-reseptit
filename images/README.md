@@ -25,6 +25,7 @@ Tiedostonimi kertoo reseptin. Esimerkkejä:
 | `protsku brownie 2.jpg` | Kengänpohjabrownie (prosessi) |
 | `rulla_main.jpg` | Kauratortilla jauhelihalla… (pääkuva) |
 | `koko rulla.jpg` / `jauheliha maustettu.jpg` | Kauratortilla jauhelihalla… |
+| `herneproteiinipasta-raejuustosoosi.jpg` | Herneproteiinipasta kermaisella raejuustosoosilla |
 
 Tai kansio: `images/rahkapohja-pizza/uuni.jpg`
 

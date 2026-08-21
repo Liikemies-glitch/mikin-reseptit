@@ -280,6 +280,57 @@
           "image": null
         },
         {
+          "title": "Herneproteiinipasta kermaisella raejuustosoosilla",
+          "meta": "2 annosta",
+          "blocks": [
+            {
+              "type": "section",
+              "label": "Ainekset",
+              "content": "",
+              "items": [
+                "150 g pastaa (kuivapaino)",
+                "50 g herneproteiinisuikaletta (Hernis, ~40 g proteiinia)",
+                "1,5 rkl öljyä",
+                "1 chili",
+                "2 valkosipulinkynttä",
+                "Pizzamaustetta tai oreganoa (kuullotukseen)",
+                "300 g raejuustoa (normi raejuusto)",
+                "100 g Philadelphia Light -tuorejuustoa",
+                "0,5 dl lihalientä",
+                "Street Food Spice -taco/burrito-mauste (soosiin)",
+                "Suolaa ja mustapippuria (herneproteiinin maustamiseen)",
+                "0,5 rkl srirachaa (soosiin)"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Valmistus",
+              "content": "",
+              "items": [],
+              "steps": [
+                "Kuullota valkosipuli, chili ja pizzamauste/oregano öljyssä pannulla.",
+                "Lisää herneproteiinisuikaleet. Paista kunnolla väriä saaden, mausta suolalla ja mustapippurilla.",
+                "Keitä pasta erikseen kypsäksi, valuta.",
+                "Blenderoi soosi: raejuusto, Philadelphia Light, lihaliemi, Street Food Spice -mauste ja sriracha tasaiseksi ja kermaiseksi.",
+                "Valuta pastan keitinvesi pois pastakattilasta.",
+                "Kaada soosi ja suikaleet pastakattilaan pastan joukkoon ja sekoita tasaiseksi. Valmis!"
+              ]
+            },
+            {
+              "type": "section",
+              "label": "Makrot",
+              "content": "~637 kcal / ~53,5 g prot per annos (koko satsi ~1273 kcal / ~107 g prot).",
+              "items": []
+            }
+          ],
+          "rating": 8,
+          "id": "paaruuat-6",
+          "images": [
+            "images/herneproteiinipasta-raejuustosoosi.webp"
+          ],
+          "image": "images/herneproteiinipasta-raejuustosoosi.webp"
+        },
+        {
           "title": "Keltainen curry",
           "meta": "~4–5 annosta",
           "blocks": [
@@ -312,7 +363,7 @@
             }
           ],
           "rating": 9,
-          "id": "paaruuat-6",
+          "id": "paaruuat-7",
           "images": [
             "images/Keltainen curry.webp"
           ],
@@ -378,7 +429,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-7",
+          "id": "paaruuat-8",
           "images": [],
           "image": null
         },
@@ -416,7 +467,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-8",
+          "id": "paaruuat-9",
           "images": [],
           "image": null
         },
@@ -467,7 +518,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-9",
+          "id": "paaruuat-10",
           "images": [
             "images/kanatortilla.webp",
             "images/kanatortillan täytteet.webp"
@@ -550,7 +601,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-10",
+          "id": "paaruuat-11",
           "images": [
             "images/rulla_main.webp",
             "images/koko rulla.webp",
@@ -610,7 +661,7 @@
             }
           ],
           "rating": 9,
-          "id": "paaruuat-11",
+          "id": "paaruuat-12",
           "images": [],
           "image": null
         },
@@ -656,7 +707,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-12",
+          "id": "paaruuat-13",
           "images": [
             "images/pizza2.webp"
           ],
@@ -722,7 +773,7 @@
             }
           ],
           "rating": 10,
-          "id": "paaruuat-13",
+          "id": "paaruuat-14",
           "images": [
             "images/kebabbia.webp"
           ],
@@ -760,7 +811,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-14",
+          "id": "paaruuat-15",
           "images": [],
           "image": null
         },
@@ -820,7 +871,7 @@
             }
           ],
           "rating": 8,
-          "id": "paaruuat-15",
+          "id": "paaruuat-16",
           "images": [],
           "image": null
         },
@@ -881,7 +932,7 @@
             }
           ],
           "rating": 7,
-          "id": "paaruuat-16",
+          "id": "paaruuat-17",
           "images": [
             "images/kalapasta ready meal.webp",
             "images/kalapasta 2.webp",
@@ -1753,6 +1804,20 @@
       "id": "paaruuat-6",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
+      "title": "Herneproteiinipasta kermaisella raejuustosoosilla",
+      "meta": "2 annosta",
+      "macros": "~637 kcal / ~53,5 g prot per annos (koko satsi ~1273 kc…",
+      "rating": 8,
+      "image": "images/herneproteiinipasta-raejuustosoosi.webp",
+      "images": [
+        "images/herneproteiinipasta-raejuustosoosi.webp"
+      ]
+    },
+    {
+      "kind": "recipe",
+      "id": "paaruuat-7",
+      "sectionId": "paaruuat",
+      "section": "Pääruoat",
       "title": "Keltainen curry",
       "meta": "~4–5 annosta",
       "macros": "5 ann: ~358 kcal / ~37 g prot · 4 ann: ~448 kcal / ~46…",
@@ -1764,7 +1829,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-7",
+      "id": "paaruuat-8",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Gluteeniton makaroonilaatikko (munaton)",
@@ -1776,7 +1841,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-8",
+      "id": "paaruuat-9",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Bataatti-jauhelihabowl",
@@ -1788,7 +1853,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-9",
+      "id": "paaruuat-10",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Kanatortillat",
@@ -1803,7 +1868,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-10",
+      "id": "paaruuat-11",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Kauratortilla jauhelihalla ja valkosipulisoosilla",
@@ -1820,7 +1885,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-11",
+      "id": "paaruuat-12",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Teriyaki-jauhelihaperunavuoka",
@@ -1832,7 +1897,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-12",
+      "id": "paaruuat-13",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Rahkapohja-pizza",
@@ -1846,7 +1911,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-13",
+      "id": "paaruuat-14",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Rullakebab",
@@ -1860,7 +1925,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-14",
+      "id": "paaruuat-15",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Tonnikalamelt ruisleipä",
@@ -1872,7 +1937,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-15",
+      "id": "paaruuat-16",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Marokkolainen kanapata",
@@ -1884,7 +1949,7 @@
     },
     {
       "kind": "recipe",
-      "id": "paaruuat-16",
+      "id": "paaruuat-17",
       "sectionId": "paaruuat",
       "section": "Pääruoat",
       "title": "Curry-lohipasta",
