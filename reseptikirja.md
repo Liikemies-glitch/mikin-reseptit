@@ -136,7 +136,7 @@ Reseptejä rakennettu fat loss -tavoitteen tueksi: korkea proteiini, kontrolloid
 ---
 
 ### Herneproteiinipasta kermaisella raejuustosoosilla
-*2 annosta · 8/10*
+*2 annosta · 10/10*
 
 **Ainekset:**
 - 150 g pastaa (kuivapaino)
